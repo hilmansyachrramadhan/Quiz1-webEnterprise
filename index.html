@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Web Enterprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Soal Essay: Document Objek Model</h1>
+    <div>
+        <img id="img1" src="flo1.jpg">
+        <img id="img2" src="flo2.jpg">
+        <img id="img3" src="flo3.jpg">
+    </div>
+
+    <div>
+        <p id="text1">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p> 
+    </div>
+
+    <form action="#">
+        <input type="button" id="chtext" value="Change Text Color">
+        <input type="button" id="bccol" value="Change Background Color">
+
+    </form>
+
+    <div id="basket" style="border-style:solid">
+        <p id="basketstat"> The flower basket currently contain 0 flowers</p>
+    </div>
+
+    <div id="colorPopup" class="popup-overlay">
+        <div class="popup-content">
+            <h3>Input your color</h3>
+            <input type="text" id="colorInput" placeholder="e.g., red, blue, #ff0000">
+            <div class="popup-buttons">
+                <button id="cancelBtn">Cancel</button>
+                <button id="okBtn">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
